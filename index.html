@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Royal Spice Restaurant | Premium Fine-Dining Indian Cuisine</title>
+  <meta name="description" content="Indulge in authentic Indian flavors crafted with passion at Royal Spice Restaurant. Experience fine-dining, traditional recipes, and luxury hospitality in a warm, inviting atmosphere. Book your table or order online today.">
+  <meta name="keywords" content="Indian restaurant, fine dining, biryani, butter chicken, masala dosa, gulab jamun, royal spice restaurant, table booking, online food order">
+  <meta name="author" content="Royal Spice Restaurant">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Royal Spice Restaurant | Premium Fine-Dining Indian Cuisine">
+  <meta property="og:description" content="Indulge in authentic Indian flavors crafted with passion at Royal Spice Restaurant. Experience fine-dining, traditional recipes, and luxury hospitality.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Royal Spice Restaurant | Premium Fine-Dining Indian Cuisine">
+  <meta name="twitter:description" content="Indulge in authentic Indian flavors crafted with passion at Royal Spice Restaurant. Experience fine-dining, traditional recipes, and luxury hospitality.">
+  
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to Content</a>
+
+
+  <!-- Header Navigation -->
+  <header id="main-header">
+    <div class="container header-container">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo-icon">R</div>
+        <span>Royal Spice</span>
+      </a>
+      
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#home" class="active" id="nav-home">Home</a></li>
+          <li><a href="#menu" id="nav-menu-link">Menu</a></li>
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#gallery" id="nav-gallery">Gallery</a></li>
+          <li><a href="#reservations" id="nav-reservations">Reservations</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Multi-language selection -->
+        <select class="lang-select" id="language-switcher" aria-label="Select Language" onchange="switchLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+        </select>
+        
+        <!-- Dark/Light theme toggle -->
+        <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Theme" onclick="toggleTheme()">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        
+        <!-- Cart toggle button -->
+        <button class="icon-btn" id="cart-toggle-btn" aria-label="Open Cart" onclick="scrollToOrder()">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cart-header-count">0</span>
+        </button>
+        
+        <!-- Hamburger Menu for Mobile -->
+        <div class="hamburger" id="hamburger-menu" aria-label="Toggle Menu" onclick="toggleMobileNav()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <!-- Luxurious cinematic image backdrop -->
+        <img src="https://images.unsplash.com/photo-1585938338392-50a59970d8ee?q=80&w=1920&auto=format&fit=crop" alt="Delicious Cinematic Indian Feast Background">
+      </div>
+      <div class="hero-overlay"></div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-award"></i> <span data-translate="experience-tag">Royal Culinary Excellence</span>
+          </div>
+          <h1 id="hero-headline">
+            <span data-translate="hero-headline-1">Experience Authentic</span> <br>
+            <span class="gold-text" data-translate="hero-headline-2">Indian Cuisine</span>
+          </h1>
+          <p id="hero-subheadline" data-translate="hero-subheadline">
+            Fresh Ingredients • Traditional Recipes • Memorable Dining
+          </p>
+          <div class="hero-ctas">
+            <a href="#reservations" class="btn-primary" id="hero-reserve-cta">
+              <i class="fa-regular fa-calendar-check"></i>
+              <span data-translate="reserve-table-btn">Reserve a Table</span>
+            </a>
+            <a href="#menu" class="btn-secondary" id="hero-menu-cta">
+              <i class="fa-solid fa-utensils"></i>
+              <span data-translate="view-menu-btn">View Menu</span>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Floating Food Cards -->
+        <div class="hero-visual">
+          <div class="floating-card fc-1">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=300&auto=format&fit=crop" alt="Royal Chicken Biryani">
+            <h4 data-translate="dish-biryani">Biryani</h4>
+            <p data-translate="card-price-biryani">From ₹399</p>
+          </div>
+          <div class="floating-card fc-2">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=300&auto=format&fit=crop" alt="Creamy Butter Chicken">
+            <h4 data-translate="dish-butter-chicken">Butter Chicken</h4>
+            <p data-translate="card-price-butter">From ₹380</p>
+          </div>
+          <div class="floating-card fc-3">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=300&auto=format&fit=crop" alt="Crispy Masala Dosa">
+            <h4 data-translate="dish-dosa">Masala Dosa</h4>
+            <p data-translate="card-price-dosa">From ₹180</p>
+          </div>
+          <div class="floating-card fc-4">
+            <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=300&auto=format&fit=crop" alt="Golden Paneer Tikka">
+            <h4 data-translate="dish-paneer-tikka">Paneer Tikka</h4>
+            <p data-translate="card-price-paneer">From ₹280</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section class="section-padding" id="featured-dishes">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="featured-title">Signature Masterpieces</h2>
+          <p data-translate="featured-sub">Hand-selected culinary treasures prepared by our master chefs, showcasing the rich culinary heritage of India.</p>
+        </div>
+        
+        <div class="featured-grid" id="featured-grid-container">
+          <!-- Rendered dynamically by JavaScript with stunning premium design -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Ordering & Menu Section -->
+    <section class="section-padding" id="menu" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="menu-title">Royal Taste, Ordered Easily</h2>
+          <p data-translate="menu-sub">Browse our exquisite multi-cuisine selection, customize spices, and enjoy direct-to-home luxury delivery.</p>
+        </div>
+        
+        <div class="ordering-layout">
+          <!-- Main Menu Filtering & Items -->
+          <div class="ordering-main glass-panel">
+            <div class="order-controls">
+              <!-- Food Category Filters -->
+              <div class="order-categories" id="menu-categories" role="tablist" aria-label="Menu Categories">
+                <button class="cat-btn active" role="tab" aria-selected="true" onclick="filterMenu('all', this)" id="cat-all">All Dishes</button>
+                <button class="cat-btn" role="tab" aria-selected="false" onclick="filterMenu('starters', this)" id="cat-starters">Starters</button>
+                <button class="cat-btn" role="tab" aria-selected="false" onclick="filterMenu('mains', this)" id="cat-mains">Mains</button>
+                <button class="cat-btn" role="tab" aria-selected="false" onclick="filterMenu('breads', this)" id="cat-breads">Tandoor Breads</button>
+                <button class="cat-btn" role="tab" aria-selected="false" onclick="filterMenu('desserts', this)" id="cat-desserts">Desserts</button>
+              </div>
+              
+              <!-- Search Bar -->
+              <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="menu-search" placeholder="Search culinary favorites..." oninput="handleSearch(this.value)">
+              </div>
+            </div>
+            
+            <!-- Items Grid -->
+            <div class="menu-items-grid" id="menu-items-container">
+              <!-- Rendered Dynamically -->
+            </div>
+          </div>
+          
+          <!-- Real-Time Ordering Cart Sidebar -->
+          <aside class="cart-panel glass-panel" aria-label="Shopping Cart">
+            <div class="cart-header">
+              <h3><i class="fa-solid fa-bag-shopping gold-text"></i> <span data-translate="cart-title">Your Order Basket</span></h3>
+              <span class="badge badge-best" id="cart-item-count">0 Items</span>
+            </div>
+            
+            <!-- Delivery vs Pickup Selector -->
+            <div class="cart-toggle-modes">
+              <button class="mode-btn active" onclick="toggleOrderMode('delivery', this)" id="mode-delivery">Delivery</button>
+              <button class="mode-btn" onclick="toggleOrderMode('pickup', this)" id="mode-pickup">Pickup</button>
+            </div>
+            
+            <div class="cart-items" id="cart-items-container">
+              <!-- Dynamic Basket List -->
+              <div style="text-align: center; color: var(--color-text-muted); padding: 40px 0;">
+                <i class="fa-solid fa-utensils" style="font-size: 2.5rem; margin-bottom: 10px; display: block; opacity: 0.5;"></i>
+                <p data-translate="empty-cart">Your food basket is empty.</p>
+              </div>
+            </div>
+            
+            <!-- Real-Time Cart Calculations -->
+            <div class="cart-summary">
+              <div class="cart-summary-line">
+                <span data-translate="cart-subtotal">Subtotal</span>
+                <span id="cart-subtotal">₹0</span>
+              </div>
+              <div class="cart-summary-line">
+                <span data-translate="cart-tax">VAT / Service Tax (10%)</span>
+                <span id="cart-tax">₹0</span>
+              </div>
+              <div class="cart-summary-line" id="delivery-fee-row">
+                <span data-translate="cart-delivery">Estimated Delivery Fee</span>
+                <span id="cart-delivery-fee">₹60</span>
+              </div>
+              <div class="cart-total-line">
+                <span data-translate="cart-total">Total Amount</span>
+                <span id="cart-grand-total" class="gold-text">₹0</span>
+              </div>
+              
+              <!-- Loyalty point widget -->
+              <div class="loyalty-banner" id="loyalty-rewards-banner">
+                <i class="fa-solid fa-crown"></i> Complete order to earn <strong id="loyalty-points">0</strong> Loyalty Points!
+              </div>
+              
+              <!-- Checkout Action -->
+              <button class="btn-primary" style="width: 100%; justify-content: center; margin-bottom: 10px;" onclick="initiateCheckout()" id="checkout-btn">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span data-translate="checkout-btn">Secure Checkout</span>
+              </button>
+              
+              <button class="btn-secondary" style="width: 100%; justify-content: center; font-size: 0.85rem; padding: 10px;" onclick="whatsappCheckout()" id="whatsapp-order-btn">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span data-translate="whatsapp-order-btn">Order via WhatsApp</span>
+              </button>
+              
+              <p style="font-size: 0.75rem; text-align: center; color: var(--color-text-muted); margin-top: 12px;">
+                <i class="fa-solid fa-clock"></i> <span data-translate="delivery-time-text">Estimated Delivery Time: 35-45 Mins</span>
+              </p>
+            </div>
+            
+            <!-- AI Recommender Sub-widget -->
+            <div class="ai-recommendation" id="ai-recommender-widget">
+              <h4><i class="fa-solid fa-wand-magic-sparkles"></i> <span data-translate="ai-rec-title">AI Culinary Concierge</span></h4>
+              <div class="ai-content">
+                <p data-translate="ai-rec-prompt">Looking for the perfect pairing? Select preference:</p>
+                <div class="ai-chips">
+                  <span class="ai-chip active" onclick="getAIRecommendation('veg', this)">Pure Veg</span>
+                  <span class="ai-chip" onclick="getAIRecommendation('spicy', this)">Spicy & Rich</span>
+                  <span class="ai-chip" onclick="getAIRecommendation('dessert', this)">Sweet Endings</span>
+                </div>
+                <div id="ai-rec-result" style="font-weight: 500; color: var(--color-gold); margin-top: 8px;">
+                  <!-- Dynamic response -->
+                  Recommended: Paneer Butter Masala + Butter Naan
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+      <div class="container about-layout">
+        <!-- Images Grid Side -->
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800&auto=format&fit=crop" alt="Royal Spice Luxurious Fine-Dining Restaurant Interior">
+          </div>
+          <div class="about-img-sub">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=400&auto=format&fit=crop" alt="Head Master Chef preparing authentic dishes with culinary perfection">
+          </div>
+        </div>
+        
+        <!-- Story / Text Side -->
+        <div class="about-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-history"></i> <span data-translate="about-badge">Our Legacy Since 2016</span>
+          </div>
+          <h2 style="font-size: 3rem; margin-bottom: 25px;" data-translate="about-title">Crafting Imperial Indian Feasts</h2>
+          <p style="color: var(--color-text-secondary); margin-bottom: 20px;" data-translate="about-p1">
+            At Royal Spice Restaurant, we believe that dining is an art form. Inspired by the rich culinary traditions of Mughal and Royal Indian households, our dishes are slowly simmered, heavily infused with hand-ground spices, and served with a luxurious warmth.
+          </p>
+          <p style="color: var(--color-text-secondary); margin-bottom: 30px;" data-translate="about-p2">
+            Led by Master Chef Ranveer Kapoor, who brings over 20 years of Michelin-starred hospitality experience, our kitchen carefully prepares every masala, selects pristine farm-fresh produce, and crafts traditional dishes with modern presentations that have wowed gourmands worldwide.
+          </p>
+          
+          <!-- Interactive Statistics Counter -->
+          <div class="stats-grid">
+            <div class="stat-item glass-panel">
+              <div class="stat-number" id="stat-customers">50k+</div>
+              <div class="stat-label" data-translate="stat-lbl-customers">Happy Diners Served</div>
+            </div>
+            <div class="stat-item glass-panel">
+              <div class="stat-number" id="stat-dishes">25+</div>
+              <div class="stat-label" data-translate="stat-lbl-dishes">Signature Dishes</div>
+            </div>
+            <div class="stat-item glass-panel">
+              <div class="stat-number" id="stat-years">10+</div>
+              <div class="stat-label" data-translate="stat-lbl-years">Years Culinary Experience</div>
+            </div>
+            <div class="stat-item glass-panel">
+              <div class="stat-number" id="stat-rating">4.8★</div>
+              <div class="stat-label" data-translate="stat-lbl-rating">Google Dining Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seating & Table Reservations Section -->
+    <section class="section-padding" id="reservations" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="res-title">Secure An Imperial Table</h2>
+          <p data-translate="res-sub">Avoid waiting queues. Choose your ideal table visually, select your favorite corner, and reserve in seconds.</p>
+        </div>
+        
+        <div class="reservation-layout">
+          <!-- Form Section -->
+          <form class="booking-form glass-panel" id="table-booking-form" onsubmit="handleReservationSubmit(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="res-name" data-translate="lbl-name">Full Name</label>
+                <input type="text" id="res-name" required placeholder="Lord/Lady Name">
+              </div>
+              <div class="form-group">
+                <label for="res-phone" data-translate="lbl-phone">Mobile Number</label>
+                <input type="tel" id="res-phone" required placeholder="+1 (555) 000-0000">
+              </div>
+              <div class="form-group">
+                <label for="res-email" data-translate="lbl-email">Email Address</label>
+                <input type="email" id="res-email" required placeholder="royalty@example.com">
+              </div>
+              <div class="form-group">
+                <label for="res-guests" data-translate="lbl-guests">Number of Guests</label>
+                <select id="res-guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8+ Guests (VIP Family Table)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="res-date" data-translate="lbl-date">Reservation Date</label>
+                <input type="date" id="res-date" required>
+              </div>
+              <div class="form-group">
+                <label for="res-time" data-translate="lbl-time">Dining Time</label>
+                <select id="res-time" required>
+                  <option value="12:00">12:00 PM (Lunch)</option>
+                  <option value="14:00">02:00 PM (Lunch)</option>
+                  <option value="18:30">06:30 PM (Grand Dinner)</option>
+                  <option value="20:30">08:30 PM (Royal Dinner)</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label for="res-requests" data-translate="lbl-requests">Special Requests / Preferred Table Location</label>
+                <textarea id="res-requests" rows="3" placeholder="Allergies, anniversaries, or preferred table selection..."></textarea>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+              <button type="submit" class="btn-primary" id="submit-reserve-btn">
+                <i class="fa-solid fa-chair"></i>
+                <span data-translate="res-btn-reserve">Reserve Table Now</span>
+              </button>
+              <a href="tel:+1555123456" class="btn-secondary" id="res-btn-call">
+                <i class="fa-solid fa-phone"></i>
+                <span data-translate="res-btn-call">Call Restaurant</span>
+              </a>
+            </div>
+          </form>
+          
+          <!-- Visual Seating Map Layout -->
+          <div class="reservation-visual">
+            <div class="seating-map-container glass-panel">
+              <h3 class="seating-title"><i class="fa-solid fa-map-location-dot"></i> <span data-translate="seating-title">Interactive Luxury Floor Plan</span></h3>
+              <p style="font-size: 0.8rem; color: var(--color-text-secondary); margin-bottom: 20px;" data-translate="seating-sub">Tap on any available green table below to instantly secure it.</p>
+              
+              <div class="seating-grid" id="floor-seating-grid">
+                <!-- Seating layout cards rendered by JS -->
+              </div>
+              
+              <div class="seating-legend">
+                <div class="legend-item">
+                  <span class="legend-dot avail"></span>
+                  <span data-translate="legend-avail">Available</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot bkd"></span>
+                  <span data-translate="legend-bkd">Booked</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot sel"></span>
+                  <span data-translate="legend-sel">Your Choice</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Quick QR Code Menu Access -->
+            <div class="glass-panel" style="padding: 20px; border-radius: var(--border-radius-md); text-align: center;">
+              <h4><i class="fa-solid fa-qrcode gold-text"></i> <span data-translate="qr-menu-title">Digital Contactless QR Menu</span></h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin: 10px 0 15px;" data-translate="qr-menu-desc">Dining in? Scan our luxury digital QR code menu directly on your mobile device.</p>
+              <button class="btn-secondary" style="font-size: 0.85rem; padding: 8px 16px;" onclick="showQrModal()" id="view-qr-btn">
+                <span data-translate="qr-menu-btn">View Live QR Code</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section-padding" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="gallery-title">The Culinary Gallery</h2>
+          <p data-translate="gallery-sub">A feast for the eyes. Capture the atmosphere, grand celebrations, chef specials, and luxury dining spaces.</p>
+        </div>
+        
+        <!-- Category Filters -->
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Gallery Filters">
+          <button class="cat-btn active" onclick="filterGallery('all', this)">All</button>
+          <button class="cat-btn" onclick="filterGallery('food', this)">Food</button>
+          <button class="cat-btn" onclick="filterGallery('interior', this)">Interior</button>
+          <button class="cat-btn" onclick="filterGallery('events', this)">Events</button>
+        </div>
+        
+        <!-- Masonry Grid -->
+        <div class="gallery-grid" id="masonry-gallery">
+          <div class="gallery-item wide tall food" onclick="openLightbox('https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=600&auto=format&fit=crop" alt="Exquisite Premium Tandoori Platter">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-tandoori">Royal Tandoori Kebab</h4>
+              <span data-translate="gal-food-tag">Food / Appetizer</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item interior" onclick="openLightbox('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400&auto=format&fit=crop" alt="Vip lounge fine-dining setup">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-lounge">The Maharaja Lounge</h4>
+              <span data-translate="gal-interior-tag">Interior / Luxury</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item tall food" onclick="openLightbox('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=500&auto=format&fit=crop" alt="Luxurious dessert serving">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-gulab">Saffron Gulab Jamun</h4>
+              <span data-translate="gal-food-tag">Food / Dessert</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item events" onclick="openLightbox('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=400&auto=format&fit=crop" alt="Elegant wedding catering styling">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-wedding">Grand Wedding Buffet</h4>
+              <span data-translate="gal-events-tag">Events / Catering</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item wide food" onclick="openLightbox('https://images.unsplash.com/photo-1601050690597-df056fb4ce78?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?q=80&w=600&auto=format&fit=crop" alt="Golden Masala Dosa plating">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-dosa">Crispy South Indian Dosa</h4>
+              <span data-translate="gal-food-tag">Food / Classics</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item interior" onclick="openLightbox('https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000&auto=format&fit=crop')">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=400&auto=format&fit=crop" alt="Cozy romantic candlelight dining tables">
+            <div class="gallery-overlay">
+              <h4 data-translate="gal-table">Candlelit Archways</h4>
+              <span data-translate="gal-interior-tag">Interior / Atmosphere</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers Countdown Section -->
+    <section class="section-padding" id="special-offers" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="offers-title">Royal Feasts, Exclusive Offers</h2>
+          <p data-translate="offers-sub">Limited-time seasonal experiences crafted to pamper your palate and elevate family celebrations.</p>
+        </div>
+        
+        <div class="offers-grid" id="offers-container">
+          <!-- Slide cards rendered by Javascript dynamically with countdown timers -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Carousel Section -->
+    <section class="section-padding reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="reviews-title">Praise From The Nobles</h2>
+          <p data-translate="reviews-sub">Read authentic reviews from food critics and families who have savored our royal preparations.</p>
+        </div>
+        
+        <!-- Interactive Slides -->
+        <div class="reviews-container">
+          <button class="review-ctrl-btn rc-prev" aria-label="Previous Review" onclick="prevReview()"><i class="fa-solid fa-chevron-left"></i></button>
+          
+          <div id="reviews-slider">
+            <!-- Dynamically populated review slides -->
+          </div>
+          
+          <button class="review-ctrl-btn rc-next" aria-label="Next Review" onclick="nextReview()"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        
+        <!-- Trustpilot & Google Ratings Statistics -->
+        <div class="reviews-stats-summary">
+          <div class="rev-stat-box">
+            <div class="rev-stat-val">4.8</div>
+            <div class="rev-stat-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+            <div class="rev-stat-lbl" data-translate="rev-google">Google Business Rating</div>
+          </div>
+          <div class="rev-stat-box">
+            <div class="rev-stat-val">4,200+</div>
+            <div class="rev-stat-stars" style="color: transparent; border-top: 1px solid var(--glass-border); padding-top: 5px;"></div>
+            <div class="rev-stat-lbl" data-translate="rev-total">Verified Customer Reviews</div>
+          </div>
+          <div class="rev-stat-box">
+            <div class="rev-stat-val">99%</div>
+            <div class="rev-stat-stars" style="color: transparent; border-top: 1px solid var(--glass-border); padding-top: 5px;"></div>
+            <div class="rev-stat-lbl" data-translate="rev-satisfaction">Culinary Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering & Events Section -->
+    <section class="section-padding" id="catering" style="background-color: var(--bg-secondary);">
+      <div class="container about-layout">
+        <!-- Visual Section Left -->
+        <div class="catering-visual">
+          <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=800&auto=format&fit=crop" alt="Premium banquets and high-end wedding catering decoration">
+        </div>
+        
+        <!-- Booking Inquiry Right -->
+        <div class="catering-info">
+          <div class="hero-badge">
+            <i class="fa-solid fa-utensils"></i> <span data-translate="cat-badge">Imperial Catering</span>
+          </div>
+          <h2 style="font-size: 2.8rem; margin-bottom: 20px;" data-translate="cat-title">Bespoke Catering & Events</h2>
+          <p style="color: var(--color-text-secondary); margin-bottom: 25px;" data-translate="cat-desc">
+            Transform your special milestones into imperial banquets. We offer customized luxury catering for weddings, high-profile corporate galas, birthday parties, and warm family functions, complete with custom spice levels and visual food theater counters.
+          </p>
+          
+          <div class="form-group" style="margin-bottom: 20px;">
+            <button class="btn-primary" onclick="showCateringModal()" id="catering-inquiry-btn">
+              <i class="fa-solid fa-file-invoice-dollar"></i>
+              <span data-translate="cat-btn">Send Catering Inquiry</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-translate="contact-title">Visit The Palace</h2>
+          <p data-translate="contact-sub">Conveniently situated in the city heart. Book direct, navigate easily, or contact our support team.</p>
+        </div>
+        
+        <div class="contact-layout">
+          <!-- Information card left -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div class="contact-details">
+                <h4 data-translate="con-lbl-address">Our Address</h4>
+                <p>128 Palace View Avenue, Saffron Lane, Manhattan, NY 10001</p>
+                <a href="https://maps.google.com" target="_blank" class="gold-text" style="font-size: 0.85rem; font-weight: 600; text-decoration: underline; margin-top: 5px; display: inline-block;">
+                  <i class="fa-solid fa-directions"></i> Get Directions
+                </a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-details">
+                <h4 data-translate="con-lbl-phone">Reservations & Delivery Line</h4>
+                <p>+1 (555) 123-4567</p>
+                <p>+1 (555) 765-4321</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="contact-details">
+                <h4 data-translate="con-lbl-whatsapp">Order/Support via WhatsApp</h4>
+                <p>+1 (555) 999-8888 (24/7 Royal Support)</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="contact-details">
+                <h4 data-translate="con-lbl-hours">Opening Dining Hours</h4>
+                <div class="hours-grid">
+                  <span>Mon - Thu:</span> <span>12:00 PM - 10:00 PM</span>
+                  <span>Fri - Sat:</span> <span>12:00 PM - 11:30 PM (Grand Dinner)</span>
+                  <span>Sunday:</span> <span>12:00 PM - 10:30 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Interactive maps right -->
+          <div class="map-wrapper">
+            <!-- Simulated premium Map layout using highly clean maps API loader or high quality frame -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.428236712345!2d-73.98765432101234!3d40.75887654321012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2585f27535677%3A0x7e02df082725fa89!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+              allowfullscreen="" loading="lazy" aria-label="Interactive Google Map of Royal Spice Restaurant location"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <a href="#home" class="logo" style="margin-bottom: 15px;">
+          <div class="logo-icon">R</div>
+          <span>Royal Spice</span>
+        </a>
+        <p style="font-size: 0.9rem; margin-bottom: 20px;" data-translate="footer-desc">
+          Savor fine Mughlai, South Indian, and multi-cuisine signature creations prepared with the freshest ingredients, premium farm butter, and love.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h3 data-translate="foot-col-links">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#gallery">Culinary Gallery</a></li>
+          <li><a href="#reservations">Table Booking</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h3 data-translate="foot-col-cuisines">Popular Offerings</h3>
+        <ul class="footer-links">
+          <li><a href="#menu">Chicken Biryani</a></li>
+          <li><a href="#menu">Garlic Butter Naan</a></li>
+          <li><a href="#menu">Paneer Butter Masala</a></li>
+          <li><a href="#menu">Masala Dosa Classic</a></li>
+          <li><a href="#menu">Gulab Jamun Dessert</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h3 data-translate="foot-col-news">Royal Gazette</h3>
+        <p style="font-size: 0.9rem;" data-translate="foot-news-desc">Subscribe to receive exclusive royal invitations, weekend buffet discount codes, and seasonal festival offers.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); showNotification('Subscribed successfully!', 'success');">
+          <input type="email" placeholder="Your Email Address" required aria-label="Newsletter Email Address">
+          <button type="submit" aria-label="Subscribe Button">Join</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved. Crafted with Passion.</p>
+      <div style="display: flex; gap: 20px;">
+        <a href="#" style="text-decoration: underline;" data-translate="foot-privacy">Privacy Policy</a>
+        <a href="#" style="text-decoration: underline;" data-translate="foot-terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Popup Container -->
+  <div class="lightbox" id="gallery-lightbox" onclick="closeLightbox()">
+    <div class="lightbox-content">
+      <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+      <img src="" id="lightbox-image" alt="Enlarged gallery view">
+    </div>
+  </div>
+
+  <!-- Digital QR Code Modal -->
+  <div class="modal-overlay" id="qr-modal" onclick="closeQrModal()">
+    <div class="modal-content glass-panel" onclick="event.stopPropagation()">
+      <span class="modal-close" onclick="closeQrModal()">&times;</span>
+      <h3 style="color: var(--color-gold); margin-bottom: 10px;"><i class="fa-solid fa-qrcode"></i> Scan Contactless QR Menu</h3>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 25px;">Scan this visual digital QR code using your smartphone camera during dining for a contactless royal experience.</p>
+      
+      <!-- Visual QR Graphic -->
+      <div style="width: 220px; height: 220px; background: #fff; padding: 15px; border-radius: var(--border-radius-md); margin: 0 auto 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; position: relative;">
+        <!-- Simulated High-Quality QR Code Visual -->
+        <i class="fa-solid fa-qrcode" style="font-size: 190px; color: #000;"></i>
+        <div style="position: absolute; width: 45px; height: 45px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; border: 3px solid #fff; font-size: 1.1rem; color: #000;">R</div>
+      </div>
+      
+      <p style="font-size: 0.85rem; font-weight: 600; color: var(--color-gold);">Table-specific ordering is active.</p>
+    </div>
+  </div>
+
+  <!-- Catering Event Inquiry Modal -->
+  <div class="modal-overlay" id="catering-modal" onclick="closeCateringModal()">
+    <div class="modal-content glass-panel" onclick="event.stopPropagation()" style="text-align: left; max-width: 600px;">
+      <span class="modal-close" onclick="closeCateringModal()">&times;</span>
+      <h3 style="color: var(--color-gold); margin-bottom: 15px; text-align: center;"><i class="fa-solid fa-file-invoice-dollar"></i> Grand Event Catering Enquiry</h3>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 25px; text-align: center;">Let us design the menu for your celebration. Our event curators will contact you within 24 hours.</p>
+      
+      <form onsubmit="handleCateringSubmit(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="cat-name">Name</label>
+            <input type="text" id="cat-name" required placeholder="Event organizer name">
+          </div>
+          <div class="form-group">
+            <label for="cat-phone">Contact Number</label>
+            <input type="tel" id="cat-phone" required placeholder="+1 (555) 000-0000">
+          </div>
+          <div class="form-group">
+            <label for="cat-type">Occasion Type</label>
+            <select id="cat-type">
+              <option value="wedding">Wedding Catering</option>
+              <option value="corporate">Corporate Event</option>
+              <option value="birthday">Birthday Party</option>
+              <option value="family">Family Function</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cat-count">Approximate Guests</label>
+            <input type="number" id="cat-count" required min="10" placeholder="e.g. 50">
+          </div>
+          <div class="form-group full-width">
+            <label for="cat-notes">Additional Details (Dietary requirements, dates, etc.)</label>
+            <textarea id="cat-notes" rows="3" placeholder="Tell us about your event theme..."></textarea>
+          </div>
+        </div>
+        
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+          <i class="fa-solid fa-paper-plane"></i> Submit Event Inquiry
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dynamic Alerts (Toast notifications wrapper) -->
+  <div class="toast-container" id="toast-wrapper"></div>
+
+  <!-- JavaScript logic file -->
+  <script src="app.js"></script>
+</body>
+</html>
